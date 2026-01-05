@@ -1,0 +1,18 @@
+ticker: "AMZN"
+start_date: "2015-01-01"
+end_date: null
+
+bigquery:
+  dataset: "amzn_forecast"
+  location: "US"
+  table_raw: "raw_prices"
+  table_returns: "daily_returns"
+
+model:
+  horizon_days: 7
+  test_days: 180
+  arima:
+    p_max: 5
+    d_values: [0]
+    q_max: 5
+

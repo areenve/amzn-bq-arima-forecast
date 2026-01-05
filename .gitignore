@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# BigQuery creds should never be committed
+*.json
+
+# Optional local files
+data/raw/amzn.csv
+
+data/processed/
+
